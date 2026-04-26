@@ -1,0 +1,6 @@
+scenario,salespersons,test_cars,customers_served,customers_tested,avg_wait_reception,avg_wait_sales,avg_wait_test_drive,avg_total_time,max_wait_sales,max_total_time
+"Baseline (3 SP, 2 TC)",3,2,31,18,4.18,96.67,12.57,151.72,179.17,291.52
+"Understaffed (2 SP, 1 TC)",2,1,17,12,2.69,157.01,106.02,244.66,304.66,395.5
+"Expanded (4 SP, 3 TC)",4,3,39,26,4.27,70.95,3.54,126.72,144.84,199.78
+"Peak day (3 SP, 2 TC)",3,2,31,21,1.84,102.14,4.67,160.42,176.94,267.21
+"Large staff (5 SP, 4 TC)",5,4,52,31,6.53,34.22,2.14,101.55,86.29,172.94
